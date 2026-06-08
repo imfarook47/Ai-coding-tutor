@@ -1,0 +1,10 @@
+flask
+torch
+transformers
+peft
+accelerate
+sentencepiece
+safetensors
+bitsandbytes
+scipy
+numpy

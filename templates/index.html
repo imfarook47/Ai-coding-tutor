@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Coding Tutor</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+
+<body>
+
+<div class="main-layout">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <button id="new-chat">
+            + New Chat
+        </button>
+
+        <div id="chat-list">
+
+        </div>
+
+    </div>
+
+    <!-- Main App -->
+
+    <div class="app">
+
+        <!-- Header -->
+
+        <div class="header">
+
+            <div class="logo">
+                🤖 AI Coding Tutor
+            </div>
+
+        </div>
+
+        <!-- Chat Area -->
+
+        <div id="chat-container">
+
+            <div class="ai-message">
+                <h2>👋 Welcome!</h2>
+
+                <p>Ask me anything about programming.</p>
+
+                <ul>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>C / C++</li>
+                    <li>JavaScript</li>
+                    <li>HTML & CSS</li>
+                    <li>SQL</li>
+                    <li>Data Structures</li>
+                    <li>Algorithms</li>
+                </ul>
+
+                <p>
+                    Example:
+                    <code>Explain Python Lists</code>
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Loading -->
+
+        <div id="loading">
+            🤖 Thinking...
+        </div>
+
+        <!-- Input Area -->
+
+        <div class="input-area">
+
+            <select id="mode">
+                <option value="tutor">📘 Tutor</option>
+                <option value="debug">🐞 Debug Code</option>
+                <option value="explain">🔍 Explain Code</option>
+                <option value="interview">🎤 Interview Mode</option>
+                <option value="quiz">📝 Quiz Mode</option>
+                <option value="project">🚀 Project Generator</option>
+            </select>
+
+            <textarea
+                id="question"
+                placeholder="Message AI Coding Tutor..."
+                autocomplete="off"></textarea>
+
+            <button
+                id="send-btn"
+                onclick="askQuestion()">
+                ➤
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
